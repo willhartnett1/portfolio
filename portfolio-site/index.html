@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Will Hartnett — Portfolio</title>
+  <meta name="description" content="Portfolio of films, edits, and creative projects by Will Hartnett." />
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#"><span class="logo-dot"></span>Will Hartnett</a>
+    <nav class="nav">
+      <button class="nav-link" data-scroll="#work">Work</button>
+      <button class="nav-link" data-scroll="#about">About</button>
+      <button class="nav-link" data-scroll="#contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <h1>Editor • Director • Producer</h1>
+        <p class="tagline">Short films, docs, and branded content. I love crafting stories that move audiences.</p>
+        <div class="cta-row">
+          <a href="#work" class="btn primary">See My Work</a>
+          <a href="#contact" class="btn">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <div class="filters" id="filters"></div>
+      </div>
+
+      <div id="grid" class="grid" aria-live="polite" aria-busy="true"></div>
+
+      <template id="card-template">
+        <article class="card">
+          <button class="thumb" data-modal="open" aria-label="Open project">
+            <img class="thumb-img" alt="Project thumbnail" />
+            <div class="thumb-badge"></div>
+          </button>
+          <div class="card-meta">
+            <h3 class="card-title"></h3>
+            <p class="card-role"></p>
+            <div class="card-tags"></div>
+          </div>
+        </article>
+      </template>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <div class="about-body">
+        <img src="assets/profile-placeholder.jpg" alt="Profile photo" class="about-photo" />
+        <div>
+          <p>Hi, I’m Will — a filmmaker and editor studying Film & Media Production and Cognitive Neuroscience. I’ve worked across post‑production, documentary, and sports media. I love building engaging stories with clean visuals and tight pacing.</p>
+          <p>Tools: Avid, Premiere Pro, DaVinci Resolve, After Effects, ScriptSync, FileMaker, and more.</p>
+          <div class="about-actions">
+            <a class="btn" href="assets/Will_Hartnett_Resume.pdf" download>Download Résumé</a>
+            <a class="btn" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-head"><h2>Contact</h2></div>
+      <form class="contact-form" name="contact" data-netlify="true" method="POST">
+        <input type="hidden" name="form-name" value="contact">
+        <label>
+          <span>Name</span>
+          <input required type="text" name="name" />
+        </label>
+        <label>
+          <span>Email</span>
+          <input required type="email" name="email" />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea required name="message" rows="5"></textarea>
+        </label>
+        <button class="btn primary" type="submit">Send</button>
+        <p class="form-note">Or email me: <a href="mailto:will@example.com">will@example.com</a></p>
+      </form>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-modal="close"></div>
+    <div class="modal-card" role="document">
+      <button class="modal-close" data-modal="close" aria-label="Close">×</button>
+      <div class="modal-media" id="modalMedia"></div>
+      <div class="modal-body">
+        <h3 id="modalTitle"></h3>
+        <p class="modal-role" id="modalRole"></p>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Will Hartnett. All rights reserved.</p>
+    <div class="social">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      <a href="#" aria-label="Vimeo">Vimeo</a>
+      <a href="#" aria-label="GitHub">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

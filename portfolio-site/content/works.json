@@ -1,0 +1,46 @@
+{
+  "projects": [
+    {
+      "title": "A Canterbury Light (Spec)",
+      "role": "Editor \u2022 Color",
+      "year": "2025",
+      "tags": [
+        "Short Film",
+        "Narrative"
+      ],
+      "thumbnail": "assets/placeholder.jpg",
+      "still": "assets/placeholder-wide.jpg",
+      "description": "A reflective short about tradition vs. change, inspired by British wartime cinema.",
+      "links": {
+        "Watch Trailer": "https://example.com",
+        "Press Kit": "https://example.com/press"
+      },
+      "embed": ""
+    },
+    {
+      "title": "Brooklyn Nets \u2014 Hype Cut",
+      "role": "Editor",
+      "year": "2024",
+      "tags": [
+        "Sports",
+        "Social"
+      ],
+      "thumbnail": "assets/placeholder.jpg",
+      "description": "Fast\u2011cut social for game day featuring motion graphics and speed ramps.",
+      "links": {
+        "Vimeo": "https://example.com"
+      }
+    },
+    {
+      "title": "Doc Series: Buffalo Migration (Ark Media)",
+      "role": "Post\u2011Production Assistant",
+      "year": "2023",
+      "tags": [
+        "Documentary",
+        "Assistant Edit"
+      ],
+      "thumbnail": "assets/placeholder.jpg",
+      "description": "Archive ingest, ScriptSync, transcoding, and post workflows across episodes."
+    }
+  ]
+}
